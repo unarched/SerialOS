@@ -3,6 +3,9 @@ A really light Arch-based Linux distro for my friend's ThinkPad.
 
 This operating system is quite dated, and really needs to be re-designed, I'll get to that soon, maybe
 
+> [!CAUTION]
+> This distro hasn't gotten updates in a really long time, and may be archived in the future
+> I am focusing on other things
 
 **This build of Linux is designed to run the ThinkPad T450s ONLY. Do NOT run this distro on any other device**
 
